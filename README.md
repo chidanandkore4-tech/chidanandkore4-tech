@@ -1,30 +1,19 @@
-Redesign my GitHub profile README with an ultra-premium Apple-inspired aesthetic.
+Create a minimal, elegant, monochrome GitHub profile inspired by the reference screenshots.
 
-Design Style:
+Use a pure black background (#000000), white typography (#FFFFFF), and subtle gray tones (#808080, #B0B0B0). Maintain a clean, high-contrast, premium aesthetic.
 
-- Pure black background with elegant dark glass aesthetics.
-- Minimalist Apple-style layout with premium typography.
-- Electric blue and silver accents.
-- Futuristic, clean, luxurious, and professional.
-- Smooth animated typing banner and subtle glowing effects.
+Design a sleek GitHub profile README featuring:
 
-Profile Identity:
-CHIDU
-Engineer in Making 🚀
-BE Computer Science Engineering Student
+- Minimal pixel-art developer portrait in grayscale.
+- Large bold pixel-style developer name.
+- Clean monospace typography and terminal-inspired layout.
+- Subtle Git commit timeline using thin gray lines and white nodes.
+- Monochrome technology icons.
+- GitHub contribution heatmap in black, charcoal, and light gray.
+- Minimal GitHub statistics with elegant grayscale charts.
+- Clean project showcase with subtle borders.
+- Smooth scrolling, subtle animations, and cinematic transitions.
 
-Sections:
+Keep the design uncluttered, balanced, modern, and visually striking. Avoid all bright colors, neon effects, gradients, and excessive decoration.
 
-- Elegant hero introduction
-- Animated Software Engineer / C Programmer / Future AI Engineer banner
-- GitHub contribution stats with premium dark cards
-- Programming skills with stylish icons
-- Currently Learning section
-- Projects showcase
-- Developer activity
-- Social links
-
-Visual Details:
-Use Apple product landing page aesthetics, minimal design, glassmorphism, neon blue glow, premium spacing, and a professional tech portfolio feel.
-
-Create complete GitHub-compatible README.md Markdown and HTML code. Make it look like a premium developer portfolio, not a basic student profile.
+Final result: a sophisticated black-and-white GitHub profile that feels minimal, technical, cinematic, and professional.
