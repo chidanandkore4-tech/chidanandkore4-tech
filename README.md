@@ -1,6 +1,6 @@
                                          # 💫 About Me:
                                             ->   .......I AM EDITOR.......    <-
-                                                 ->   <br> I AM CURRENTLY LEARNING JAVA 
+                                                 ->    I AM CURRENTLY LEARNING JAVA 
                                        ->  CURRENLY SOLVING HACKERRANK
                             
 
